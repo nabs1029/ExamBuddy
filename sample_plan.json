@@ -1,0 +1,13 @@
+{
+  "exam_date": "2026-03-15",
+  "start_date": "2026-03-01",
+  "daily_hours": 4,
+  "revision_days": 2,
+  "topics": [
+    {"subject": "Physics", "name": "Electromagnetism", "difficulty": 5, "hours_needed": 8},
+    {"subject": "Physics", "name": "Optics", "difficulty": 3, "hours_needed": 4},
+    {"subject": "Maths", "name": "Calculus", "difficulty": 4, "hours_needed": 6},
+    {"subject": "Maths", "name": "Probability", "difficulty": 2, "hours_needed": 3},
+    {"subject": "Chemistry", "name": "Organic reactions", "difficulty": 4, "hours_needed": 5}
+  ]
+}
